@@ -13,6 +13,7 @@ A comprehensive compilation of state-of-the-art AI libraries, frameworks, and op
 > **Note**: This collection is the result of extensive research and aggregation from various AI tools, platforms, and GitHub repositories. It serves as a consolidated reference point, bringing together valuable resources from across the AI ecosystem. While every effort has been made to provide accurate and up-to-date information, users are encouraged to verify details from the original sources.
 
 ## Key Features:
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 - 🚀 Regularly updated with the latest AI advancements
 - 🔍 Easy navigation through categorized sections
